@@ -1,0 +1,7 @@
+batch_id,vaccine_type,storage_temp_c,ph,sterility_status,endotoxin_eu_ml
+VAC-101,Inactivated,4.5,7.0,Pass,0.12
+VAC-102,mRNA,9.4,7.1,Pass,0.18
+VAC-103,Subunit,5.2,6.1,Pass,0.20
+VAC-104,Inactivated,3.8,7.2,Fail,0.15
+VAC-105,Subunit,1.1,7.0,Pass,0.75
+VAC-106,Inactivated,6.0,6.9,Pass,0.22
